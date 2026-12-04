@@ -1,0 +1,1 @@
+CINEMATIC RESUME WEBSITE\nOpen index.html in a browser or VS Code Live Server.\nprofile.jpg is your supplied photo and is used on resume.html and biodata.html.\nEducation shows only BE – Computer Science Engineering.\nContact form validates fields and opens your email app; it does not send automatically.\n
